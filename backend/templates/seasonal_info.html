@@ -1,0 +1,90 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<style>
+    .spring-title {
+        font-size: 2.4rem;
+        font-weight: 700;
+        margin-bottom: 1rem;
+        color: #2f4f3e;
+        text-align: center;
+    }
+
+    .spring-section {
+        margin-top: 2.5rem;
+        padding: 30px;
+        border-radius: 12px;
+        background: #f4f8f4;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+    }
+
+    .spring-header {
+        font-size: 1.6rem;
+        font-weight: 650;
+        color: #5F8575;
+        margin-bottom: 1rem;
+    }
+
+    .spring-text {
+        font-size: 1.1rem;
+        color: #444;
+        line-height: 1.65;
+        margin-bottom: .6rem;
+    }
+
+    .spring-list li {
+        font-size: 1.05rem;
+        margin-bottom: .35rem;
+        color: #444;
+    }
+</style>
+
+<div class="container py-5">
+
+    <h1 class="spring-title">Spring Seasonal Products</h1>
+
+    <div class="spring-section">
+        <h2 class="spring-header">Welcome to Spring at Peter Domino’s Flowers</h2>
+        <p class="spring-text">
+            As the weather warms up and the growing season begins, spring is one of our
+            busiest and most exciting times of the year. We offer a wide selection of
+            fresh, vibrant plants to help you bring your yard, garden, or home back to
+            life after the winter.
+        </p>
+
+        <p class="spring-text">
+            Everything we sell is hand-picked for quality, and we’re always happy to help you
+            choose the right plants for your space — whether you're a beginner or an
+            experienced gardener.
+        </p>
+    </div>
+
+    <div class="spring-section">
+        <h2 class="spring-header">Popular Spring Items</h2>
+        <ul class="spring-list">
+            <li><strong>Annual Flowers:</strong> Petunias, marigolds, impatiens, pansies, geraniums</li>
+            <li><strong>Perennials:</strong> Hostas, daylilies, black-eyed Susans, lavender</li>
+            <li><strong>Hanging Baskets:</strong> Mixed annual baskets, geranium baskets, ivy geraniums</li>
+            <li><strong>Shrubs & Small Trees:</strong> Hydrangeas, azaleas, lilacs, ornamental trees</li>
+            <li><strong>Mulch:</strong> Red, black, brown — available by the bag</li>
+            <li><strong>Soil & Garden Supplies:</strong> Potting soil, compost, fertilizer, plant food</li>
+        </ul>
+    </div>
+
+    <div class="spring-section">
+        <h2 class="spring-header">When to Shop</h2>
+        <p class="spring-text">
+            We typically begin putting out spring products in early April, with the full
+            selection arriving by late April and early May. As always:
+        </p>
+
+        <ul class="spring-list">
+            <li><strong>Open Daily:</strong> 9:00 AM – 6:30 PM</li>
+            <li>New products arrive every week during peak season</li>
+            <li>Feel free to call if you’re looking for something specific</li>
+        </ul>
+    </div>
+</div>
+
+{% endblock %}

@@ -1,6 +1,78 @@
-<!DOCTYPE html>
-<html><head><meta charset="UTF-8" /><title>React + Flask Clean</title></head>
-<body><div id="root"></div><script type="module" src="/src/main.jsx"></script></body>
+{% extends "base.html" %}
 
-<p>HELLLLLO</p>
-</html>
+{% block content %}
+<style>
+    .about-title {
+        font-size: 2.4rem;
+        font-weight: 700;
+        margin-bottom: 1.2rem;
+        color: #2f4f3e;
+    }
+    .about-text {
+        font-size: 1.1rem;
+        line-height: 1.65;
+        color: #444;
+        margin-bottom: 1rem;
+    }
+    .hours-box {
+        background: #f0f5f2;
+        border-left: 5px solid #5F8575;
+        padding: 15px 18px;
+        border-radius: 8px;
+        margin-top: 1.4rem;
+    }
+    .hours-box h4 {
+        margin-bottom: .3rem;
+        font-size: 1.25rem;
+        font-weight: 650;
+        color: #2f4f3e;
+    }
+</style>
+
+<div class="container py-5">
+    <div class="row align-items-center">
+
+        <!-- LEFT COLUMN -->
+        <div class="col-md-6 mb-4 mb-md-0">
+
+            <h1 class="about-title">Welcome to Peter Domino’s Flowers</h1>
+
+            <p class="about-text">
+                My name is <strong>Peter Domino</strong>, and I’ve had the pleasure of serving the 
+                Chelmsford community and surrounding areas with quality seasonal products for many years. 
+                From early spring blooms to fall harvest favorites, my goal is to provide items that bring 
+                color, life, and personality to your home or yard.
+            </p>
+
+            <p class="about-text">
+                Throughout the year, I offer a wide selection including fresh flowers, shrubs, small 
+                trees, hanging baskets, pumpkins, wreaths, and other seasonal goods. Everything is chosen 
+                with care to ensure great quality and fair prices.
+            </p>
+
+            <p class="about-text">
+                I appreciate you taking the time to visit my website. Feel free to browse around and learn 
+                more, and don’t hesitate to reach out if you have any questions — I’m always happy to help.
+            </p>
+
+            <!-- HOURS BOX -->
+            <div class="hours-box">
+                <h4>Hours of Operation</h4>
+                <p class="about-text" style="margin-bottom:0;">
+                    <strong>Monday – Sunday:</strong> 9:00 AM – 6:30 PM
+                </p>
+            </div>
+
+        </div>
+
+        <!-- RIGHT COLUMN -->
+        <div class="col-md-6 text-center">
+            <img src="{{ url_for('static', filename='img/homepage.jpeg') }}"
+                 alt="Business Photo"
+                 class="img-fluid"
+                 style="border-radius: 12px; object-fit: cover; max-height: 500px; width: 100%;">
+        </div>
+
+    </div>
+</div>
+{% endblock %}
